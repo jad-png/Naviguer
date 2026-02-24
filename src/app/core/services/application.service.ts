@@ -2,13 +2,14 @@ import { Injectable, inject } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Application } from '../models/application.model';
+import { environment } from '../../../environments/environment';
 
 @Injectable({
     providedIn: 'root'
 })
 export class ApplicationService {
     private readonly http = inject(HttpClient);
-    private readonly apiUrl = 'http://localhost:3000/applications';
+    private readonly apiUrl =  `${environment.api.baseUrl}${environment.api.endpoints.applications}`;
 
     trackApplication(app: Application): Observable<Application> {
         return this.http.post<Application>(this.apiUrl, app);

@@ -1,0 +1,49 @@
+@keyframes slideInFromTop {
+  from {
+    transform: translateY(-1rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.animate-in {
+  animation: slideInFromTop 0.3s ease-out forwards;
+}
+@media (max-width: 640px) {
+  :host {
+    width: 100%;
+  }
+  
+  div {
+    margin: 0.5rem;
+    max-width: calc(100% - 1rem) !important;
+  }
+}
+.border-l-4.border-green-500 {
+  border-left-width: 4px;
+}
+.border-l-4.border-red-500 {
+  border-left-width: 4px;
+}
+.border-l-4.border-blue-500 {
+  border-left-width: 4px;
+}
+.border-l-4.border-yellow-500 {
+  border-left-width: 4px;
+}
+button {
+  flex-shrink: 0;
+  line-height: 1;
+}

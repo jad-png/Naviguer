@@ -1,0 +1,21 @@
+@if (toastService.toast().visible) {
+  <div [ngClass]="{
+    'bg-green-100 border-l-4 border-green-500 text-green-700': toastService.toast().type === 'success',
+    'bg-red-100 border-l-4 border-red-500 text-red-700': toastService.toast().type === 'error',
+    'bg-blue-100 border-l-4 border-blue-500 text-blue-700': toastService.toast().type === 'info',
+    'bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700': toastService.toast().type === 'warning'
+  }" 
+  class="fixed top-4 right-4 px-4 py-3 rounded shadow-lg max-w-sm z-50 
+         animate-in fade-in slide-in-from-top-5 duration-300"
+  role="alert">
+    <div class="flex items-center justify-between">
+      <p class="font-medium">{{ toastService.toast().message }}</p>
+      <button 
+        (click)="toastService.hide()" 
+        class="ml-4 text-lg font-bold hover:opacity-70 transition-opacity"
+        aria-label="Close notification">
+        ✕
+      </button>
+    </div>
+  </div>
+}

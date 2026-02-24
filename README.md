@@ -1,45 +1,50 @@
-# JobFinder - Premium Job Search Application
+# Navigeur (JobFinder)
 
-Welcome to **JobFinder**, a state-of-the-art Single Page Application (SPA) built with Angular 17+ and NgRx.
+Lightweight job-search SPA built with Angular, NgRx and Tailwind CSS. The app integrates a mock JSON backend for auth, favorites and application tracking.
 
-## 🚀 Key Features
+Quick start
 
-- **Advanced Job Search**: Instant search using public job APIs (Adzuna integration).
-- **NgRx State Management**: Reactive management of favorite job offers.
-- **Application Tracking**: Keep record of all your job applications with status updates.
-- **Secure Auth**: Persistence-ready authentication flow with JSON Server.
-- **Premium UI**: Crafted with Tailwind CSS, featuring modern typography, glassmorphism, and smooth transitions.
+- Install dependencies:
 
-## 🛠️ Technology Stack
+```bash
+npm install
+```
 
-- **Framework**: [Angular 17+](https://angular.dev/)
-- **State Management**: [@ngrx/store](https://ngrx.io/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Mock Backend**: [JSON Server](https://github.com/typicode/json-server)
-- **Icons**: [Lucide Angular](https://lucide.dev/)
+- Start the mock backend (json-server):
 
-## 🏁 Getting Started
+```bash
+npx json-server --watch db.json --port 3000
+```
 
-1. **Install Dependencies**:
-   ```bash
-   npm install
-   ```
+- Run the app:
 
-2. **Start JSON Server**:
-   ```bash
-   npx json-server --watch db.json --port 3000
-   ```
+```bash
+npm start
+```
 
-3. **Launch Application**:
-   ```bash
-   npm start
-   ```
+Run tests
 
-## 🏗️ Project Structure
+```bash
+npm test
+```
 
-- `src/app/core`: Services, Models, Guards.
-- `src/app/features`: Feature-based modules (Auth, Jobs, Favorites, Applications).
-- `src/app/store`: NgRx state definitions.
-- `src/app/shared`: Reusable components (Navbar).
+Build
 
-Enjoy finding your next dream job! 🌟
+```bash
+npm run build
+```
+
+Project layout (important folders)
+
+- `src/app/core` — core services, models and guards
+- `src/app/features` — feature components and routes (jobs, auth, favorites, applications)
+- `src/app/shared` — shared components and services (navbar, toast, job card)
+- `src/app/store` — NgRx store, actions, reducers, effects
+- `db.json` — json-server mock data
+
+Notes
+
+- The router uses lazy-loaded standalone components for each feature route.
+- Environment files are in `src/environments`.
+
+If you want a different README style or additional sections (architecture, contribution, changelog), tell me which sections to add.

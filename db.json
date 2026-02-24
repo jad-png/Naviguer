@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "email": "test@test.com",
+      "password": "test@test.com",
+      "firstName": "test",
+      "lastName": "test",
+      "id": 1
+    },
+    {
+      "email": "jad@test.com",
+      "password": "hitler20.",
+      "firstName": "jad",
+      "lastName": "bel",
+      "id": 2
+    }
+  ],
+  "favoritesOffers": [],
+  "applications": [
+    {
+      "userId": 2,
+      "offerId": 19591076,
+      "apiSource": "themuse",
+      "title": "Customer Support Expert",
+      "company": "GlossGenius",
+      "location": "Flexible / Remote",
+      "url": "https://www.themuse.com/jobs/glossgenius/customer-support-expert-93fdff",
+      "status": "pending",
+      "notes": "",
+      "dateAdded": "2026-02-20T22:25:01.526Z",
+      "id": 5
+    },
+    {
+      "userId": 2,
+      "offerId": 21164531,
+      "apiSource": "themuse",
+      "title": "Software Engineer, Android",
+      "company": "DoorDash",
+      "location": "São Paulo, Brazil",
+      "url": "https://www.themuse.com/jobs/doordash/software-engineer-android-512d7b",
+      "status": "accepted",
+      "notes": "",
+      "dateAdded": "2026-02-21T03:01:02.306Z",
+      "id": 6
+    }
+  ]
+}

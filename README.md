@@ -47,4 +47,3 @@ Notes
 - The router uses lazy-loaded standalone components for each feature route.
 - Environment files are in `src/environments`.
 
-If you want a different README style or additional sections (architecture, contribution, changelog), tell me which sections to add.
